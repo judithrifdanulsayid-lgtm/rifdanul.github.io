@@ -73,7 +73,7 @@ const products = [
     id: 3,
     name: "iPhone 11",
     category: "Bypass",
-    price: "Rp 2 Juta",
+    price: "Rp 1 Jutaan",
     badge: "Best Budget",
     specs: ["Dual Camera", "Face ID ON", "Baterai Awet", "Liquid Retina", "Bebas Reset"],
     description: "iPhone bypass paling terjangkau & terlaris. Cocok untuk daily driver, sekolah, sosmed, gaming kasual, dan dijual kembali.",
@@ -95,7 +95,7 @@ const products = [
     id: 4,
     name: "iPhone 14",
     category: "Bypass",
-    price: "Rp 3 Juta",
+    price: "Rp 2 Jutaan",
     badge: "Trusted",
     specs: ["Super Retina XDR", "Face ID ON", "Crash Detection", "Action Mode", "Bypass Aman"],
     description: "Desain modern bodi kotak flat, kamera Cinematic Mode halus, performa kencang A15 Bionic. Kondisi mulus 98-99%.",
@@ -138,14 +138,14 @@ const products = [
     id: 6,
     name: "iPhone 15",
     category: "Bypass",
-    price: "Rp 4 Juta",
+    price: "Rp 3jutaan",
     badge: "Gen Terkini",
     specs: ["USB Type-C", "Dynamic Island", "48MP Main", "Color-Infused Glass", "A16 Bionic"],
     description: "Sudah colokan USB Type-C fleksibel, Dynamic Island interaktif, dan back-glass matte halus anti sidik jari.",
     links: [
       {
         title: "Beli di Shopee ↗",
-        url: "https://s.shopee.co.id/70LTpnRsMz"
+        url: "https://s.shopee.co.id/6VPk2EpsDq"
       }
     ],
     images: [
