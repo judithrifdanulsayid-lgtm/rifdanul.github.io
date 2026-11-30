@@ -157,6 +157,20 @@ const products = [
     ]
   },
   {
+    id: 20,
+    name: "iPhone 15 plus",
+    category: "Bypass",
+    price: "Rp 3jutaan",
+    badge: "Gen Terkini",
+    specs: ["USB Type-C", "Dynamic Island", "48MP Main", "Color-Infused Glass", "A16 Bionic"],
+    description: "Sudah colokan USB Type-C fleksibel, Dynamic Island interaktif, dan back-glass matte halus anti sidik jari.",
+    links: [
+      {
+        title: "Beli di Shopee ↗️",
+        url: "https://s.shopee.co.id/5AuRl2Lfde"
+      }
+    ],
+  {
     id: 7,
     name: "iPhone 13",
     category: "Bypass",
