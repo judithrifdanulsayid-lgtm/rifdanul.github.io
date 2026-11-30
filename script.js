@@ -156,9 +156,9 @@ const products = [
       "https://down-id.img.susercontent.com/file/id-11134207-8224p-mkbvvsoi5dzbbb.webp"
     ]
   },
-  {
+    {
     id: 20,
-    name: "iPhone 15 plus",
+    name: "iPhone 15 Plus",
     category: "Bypass",
     price: "Rp 3jutaan",
     badge: "Gen Terkini",
@@ -166,10 +166,18 @@ const products = [
     description: "Sudah colokan USB Type-C fleksibel, Dynamic Island interaktif, dan back-glass matte halus anti sidik jari.",
     links: [
       {
-        title: "Beli di Shopee ↗️",
-        url: "https://s.shopee.co.id/5AuRl2Lfde"
+        title: "Beli di Shopee ↗",
+        url: "https://s.shopee.co.id/5AuRl2Lfd"
       }
     ],
+    images: [
+      "https://down-id.img.susercontent.com/file/id-11134207-8224w-mkbvvsogbdac2c.webp",
+      "https://down-id.img.susercontent.com/file/id-11134207-822wr-mp0hmn43gb9naf.webp",
+      "https://down-id.img.susercontent.com/file/id-11134207-8224x-mkbvvsonxa0w20.webp",
+      "https://down-id.img.susercontent.com/file/id-11134207-8224x-mkbvvsoqcd8kb4.webp",
+      "https://down-id.img.susercontent.com/file/id-11134207-8224p-mkbvvsoi5dzbbb.webp"
+    ]
+  },
   {
     id: 7,
     name: "iPhone 13",
