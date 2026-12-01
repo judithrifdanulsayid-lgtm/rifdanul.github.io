@@ -23,6 +23,29 @@ const products = [
       "https://i0.wp.com/thedisconnekt.com/wp-content/uploads/2024/02/Apple-iPhone-15-Pro-Max-4-1.jpg?resize=1200%2C800&ssl=1"
     ]
   },
+
+      {
+    id: 20,
+    name: "(Spaylater iPhone 15 Plus",
+    category: "Bypass",
+    price: "Rp 3jutaan",
+    badge: "Gen Terkini",
+    specs: ["USB Type-C", "Dynamic Island", "48MP Main", "Color-Infused Glass", "A16 Bionic"],
+    description: "Sudah colokan USB Type-C fleksibel, Dynamic Island interaktif, dan back-glass matte halus anti sidik jari.",
+    links: [
+      {
+        title: "Beli di Shopee ↗",
+        url: "https://s.shopee.co.id/6VPrZcWtcy"
+      }
+    ],
+    images: [
+      "https://cdnpro.eraspace.com/media/catalog/product/a/p/apple_iphone_15_plus_green_1_1.jpg",
+      "https://down-id.img.susercontent.com/file/id-11134207-822wr-mp0hmn43gb9naf.webp",
+      "https://down-id.img.susercontent.com/file/id-11134207-8224x-mkbvvsonxa0w20.webp",
+      "https://down-id.img.susercontent.com/file/id-11134207-8224x-mkbvvsoqcd8kb4.webp",
+      "https://down-id.img.susercontent.com/file/id-11134207-8224p-mkbvvsoi5dzbbb.webp"
+    ]
+  },
   {
     id: 1,
     name: "iPhone 15 Pro",
@@ -156,28 +179,7 @@ const products = [
       "https://down-id.img.susercontent.com/file/id-11134207-8224p-mkbvvsoi5dzbbb.webp"
     ]
   },
-    {
-    id: 20,
-    name: "iPhone 15 Plus",
-    category: "Bypass",
-    price: "Rp 3jutaan",
-    badge: "Gen Terkini",
-    specs: ["USB Type-C", "Dynamic Island", "48MP Main", "Color-Infused Glass", "A16 Bionic"],
-    description: "Sudah colokan USB Type-C fleksibel, Dynamic Island interaktif, dan back-glass matte halus anti sidik jari.",
-    links: [
-      {
-        title: "Beli di Shopee ↗",
-        url: "https://s.shopee.co.id/4fyCssLA4Q"
-      }
-    ],
-    images: [
-      "https://cdnpro.eraspace.com/media/catalog/product/a/p/apple_iphone_15_plus_green_1_1.jpg",
-      "https://down-id.img.susercontent.com/file/id-11134207-822wr-mp0hmn43gb9naf.webp",
-      "https://down-id.img.susercontent.com/file/id-11134207-8224x-mkbvvsonxa0w20.webp",
-      "https://down-id.img.susercontent.com/file/id-11134207-8224x-mkbvvsoqcd8kb4.webp",
-      "https://down-id.img.susercontent.com/file/id-11134207-8224p-mkbvvsoi5dzbbb.webp"
-    ]
-  },
+
   {
     id: 7,
     name: "iPhone 13",
