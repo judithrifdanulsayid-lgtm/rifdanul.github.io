@@ -2,31 +2,32 @@
 
 // 1. DATA PRODUK DENGAN DETAIL LENGKAP & SPECS
 const products = [
-  {
-    id: 0,
-    name: "iPhone 15 Pro Max",
+
+{
+    id: 143,
+    name: "iPhone 14 Pro Max",
     category: "Bypass",
-    price: "Rp 5,7 Juta",
-    badge: "🔥 Paling Diminati",
+    price: "Rp 4 Juta",
+    badge: "Best Seller",
     isSpecial: true,
-    specs: ["Titanium Frame", "Face ID ON", "Action Button", "A17 Pro", "iCloud Bebas"],
-    description: "iPhone 15 Pro Max bypass paling banyak diminati! Layar Super Retina XDR 6.7\" luas, kamera periskop 5x optical zoom terbaik, bodi titanium ringan & premium. Cocok untuk konten kreator, live streaming, dan gaming berat bergaransi toko.",
+    specs: ["Dynamic Island", "Face ID ON", "48MP Kamera", "120Hz ProMotion", "Garansi Toko"],
+    description: "Dynamic Island aktif, kamera 48MP jernih parah, support WiFi & Hotspot kencang. Pilihan terfavorit content creator & live streamer.",
     links: [
       {
         title: "Beli di Shopee ↗",
-        url: "https://s.shopee.co.id/6L5h4U5xZd"
+        url: "https://s.shopee.co.id/30qCQzsNBW"
       }
     ],
     images: [
-      "https://i0.wp.com/thedisconnekt.com/wp-content/uploads/2024/02/Apple-iPhone-15-Pro-Max-2.jpg?w=1600&ssl=1",
-      "https://i0.wp.com/thedisconnekt.com/wp-content/uploads/2024/02/Apple-iPhone-15-Pro-Max-20.jpg?resize=1200%2C800&ssl=1",
-      "https://i0.wp.com/thedisconnekt.com/wp-content/uploads/2024/02/Apple-iPhone-15-Pro-Max-4-1.jpg?resize=1200%2C800&ssl=1"
+      "https://down-id.img.susercontent.com/file/id-11134207-81ztg-mw2mty5nthc02a.webp",
+      "https://down-id.img.susercontent.com/file/id-11134207-81ztf-mw2mty5nqo7410.webp",
+      "https://down-id.img.susercontent.com/file/id-11134207-81ztp-mw2mty5nwagwa3.webp",
+      "https://cdnpro.eraspace.com/media/catalog/product/a/p/apple_iphone_15_pro_natural_titanium_4_4.jpg"
     ]
   },
-
       {
     id: 20,
-    name: "(Spaylater iPhone 15 Plus",
+    name: "(Spaylater) iPhone 15 Plus",
     category: "Bypass",
     price: "Rp 3jutaan",
     badge: "Gen Terkini",
@@ -46,28 +47,7 @@ const products = [
       "https://down-id.img.susercontent.com/file/id-11134207-8224p-mkbvvsoi5dzbbb.webp"
     ]
   },
-  {
-    id: 1,
-    name: "iPhone 15 Pro",
-    category: "Bypass",
-    price: "Rp 4,5 Juta",
-    badge: "★ Top Seller",
-    isSpecial: true,
-    specs: ["Natural Titanium", "Face ID ON", "Action Button", "A17 Pro", "iCloud Bebas"],
-    description: "iPhone bypass aman, super mulus like new 99%. Cocok untuk ngonten, video ProRes, gaming berat, dan pemakaian harian bergaransi toko.",
-    links: [
-      {
-        title: "Beli di Shopee ↗",
-        url: "https://s.shopee.co.id/8KoiM1adXw"
-      }
-    ],
-    images: [
-      "https://cdnpro.eraspace.com/media/catalog/product/a/p/apple_iphone_15_pro_natural_titanium_1_4.jpg",
-      "https://cdnpro.eraspace.com/media/catalog/product/a/p/apple_iphone_15_pro_natural_titanium_1a_4.jpg",
-      "https://cdnpro.eraspace.com/media/catalog/product/a/p/apple_iphone_15_pro_natural_titanium_2_4.jpg",
-      "https://cdnpro.eraspace.com/media/catalog/product/a/p/apple_iphone_15_pro_natural_titanium_4_4.jpg"
-    ]
-  },
+   
   {
     id: 2,
     name: "iPhone 14 Pro & 14 Promax",
@@ -92,6 +72,28 @@ const products = [
       "https://www.hellostore.id/cdn/shop/products/iPhone14ProMax-19_395619c2-7f07-4e2e-ab24-3afa8a2d457e.jpg?v=1756580156&width=1100"
     ]
   },
+ 
+    {
+    id: 0,
+    name: "iPhone 15 Pro Max",
+    category: "Bypass",
+    price: "Rp 5,7 Juta",
+    badge: "🔥 Paling Diminati",
+    isSpecial: true,
+    specs: ["Titanium Frame", "Face ID ON", "Action Button", "A17 Pro", "iCloud Bebas"],
+    description: "iPhone 15 Pro Max bypass paling banyak diminati! Layar Super Retina XDR 6.7\" luas, kamera periskop 5x optical zoom terbaik, bodi titanium ringan & premium. Cocok untuk konten kreator, live streaming, dan gaming berat bergaransi toko.",
+    links: [
+      {
+        title: "Beli di Shopee ↗",
+        url: "https://s.shopee.co.id/6L5h4U5xZd"
+      }
+    ],
+    images: [
+      "https://i0.wp.com/thedisconnekt.com/wp-content/uploads/2024/02/Apple-iPhone-15-Pro-Max-2.jpg?w=1600&ssl=1",
+      "https://i0.wp.com/thedisconnekt.com/wp-content/uploads/2024/02/Apple-iPhone-15-Pro-Max-20.jpg?resize=1200%2C800&ssl=1",
+      "https://i0.wp.com/thedisconnekt.com/wp-content/uploads/2024/02/Apple-iPhone-15-Pro-Max-4-1.jpg?resize=1200%2C800&ssl=1"
+    ]
+  },
   {
     id: 3,
     name: "iPhone 11",
@@ -112,6 +114,28 @@ const products = [
       "https://down-id.img.susercontent.com/file/sg-11134201-81zw3-mmr4hmyuaupsf4.webp",
       "https://down-id.img.susercontent.com/file/sg-11134201-81zu5-mmr4hnnid05h13.webp",
       "https://down-id.img.susercontent.com/file/sg-11134201-81ztx-mmr4hoicv6rkeb.webp"
+    ]
+  },
+  {
+    id: 1,
+    name: "iPhone 15 Pro",
+    category: "Bypass",
+    price: "Rp 4,5 Juta",
+    badge: "★ Top Seller",
+    isSpecial: true,
+    specs: ["Natural Titanium", "Face ID ON", "Action Button", "A17 Pro", "iCloud Bebas"],
+    description: "iPhone bypass aman, super mulus like new 99%. Cocok untuk ngonten, video ProRes, gaming berat, dan pemakaian harian bergaransi toko.",
+    links: [
+      {
+        title: "Beli di Shopee ↗",
+        url: "https://s.shopee.co.id/8KoiM1adXw"
+      }
+    ],
+    images: [
+      "https://cdnpro.eraspace.com/media/catalog/product/a/p/apple_iphone_15_pro_natural_titanium_1_4.jpg",
+      "https://cdnpro.eraspace.com/media/catalog/product/a/p/apple_iphone_15_pro_natural_titanium_1a_4.jpg",
+      "https://cdnpro.eraspace.com/media/catalog/product/a/p/apple_iphone_15_pro_natural_titanium_2_4.jpg",
+      "https://cdnpro.eraspace.com/media/catalog/product/a/p/apple_iphone_15_pro_natural_titanium_4_4.jpg"
     ]
   },
   {
