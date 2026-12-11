@@ -149,7 +149,7 @@ const products = [
     links: [
       {
         title: "Beli di Shopee ↗",
-        url: "https://s.shopee.co.id/70HUoYhQLg"
+        url: "https://s.shopee.co.id/9pgYz0aces"
       }
     ],
     images: [
