@@ -281,12 +281,10 @@ const products = [
       }
     ],
     images: [
-      "https://cellexportgt.com/cdn/shop/products/GKzs8E4g.jpg?v=1744227682&width=1080",
       "https://mac-center.com/cdn/shop/articles/iphone-13-pro-iphone-13-pro-max-pantalla.png?v=1774982363",
       "https://appstudio.su/wp-content/uploads/2023/02/db36c3f82fd19630bdb51ea93b13cd72.jpg",
       "https://down-id.img.susercontent.com/file/id-11134207-7ra0n-mc06nbs1coqb8d.webp",
-      "https://appstudio.su/wp-content/uploads/2023/02/f28d901753d0efc44bd3f8c63955f037-700x700.jpg",
-      "https://appleworld.co.za/cdn/shop/files/iphone_13_pro_silver_pure_back_iphone_13_pro_silver_pure_front_2-up_screen__usen_2_4_1_1_1_1_1.jpg?v=1768545594&width=3840"
+      "https://appstudio.su/wp-content/uploads/2023/02/f28d901753d0efc44bd3f8c63955f037-700x700.jpg"
     ]
   },
   {
@@ -362,7 +360,7 @@ const products = [
 // STATE MANAGEMENT
 let activeCategory = 'all';
 let searchQuery = '';
-let isOneColumnView = false;
+let isOneColumnView = true;
 let selectedJastipTier = 'under'; // 'under' = <= 4jt (150k), 'over' = > 4jt (200k)
 const slideIndexes = {};
 const touchData = {};
@@ -381,8 +379,8 @@ function updateCategoryCounts() {
   if (document.getElementById('count-inter')) document.getElementById('count-inter').innerText = countInter;
 
   // Update Category Hub button counts
-  if (document.getElementById('count-hub-bypass')) document.getElementById('count-hub-bypass').innerText = `${countBypass} Rekomendasi`;
-  if (document.getElementById('count-hub-inter')) document.getElementById('count-hub-inter').innerText = `${countInter} Rekomendasi`;
+  if (document.getElementById('count-hub-bypass')) document.getElementById('count-hub-bypass').innerText = `${countBypass} produk`;
+  if (document.getElementById('count-hub-inter')) document.getElementById('count-hub-inter').innerText = `${countInter} produk`;
 }
 
 function renderProducts(items) {
@@ -401,7 +399,7 @@ function renderProducts(items) {
     if (slideIndexes[idx] === undefined) slideIndexes[idx] = 0;
 
     // Specs HTML
-    const specsHTML = (product.specs || [])
+    const specsHTML = (product.specs || []).slice(0, 2)
       .map(sp => `<span class="spec-chip">${sp}</span>`)
       .join('');
 
@@ -424,7 +422,7 @@ function renderProducts(items) {
             <svg class="btn-icon-svg icon-shopee" viewBox="0 0 24 24" width="17" height="17" fill="currentColor">
               <path d="M19 6h-2c0-2.76-2.24-5-5-5S7 3.24 7 6H5c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-7-3c1.66 0 3 1.34 3 3H9c0-1.66 1.34-3 3-3zm7 17H5V8h14v12zm-7-8c-1.66 0-3-1.34-3-3H7c0 2.76 2.24 5 5 5s5-2.24 5-5h-2c0 1.66-1.34 3-3 3z"/>
             </svg>
-            <span class="btn-text-bold">Beli di Shopee</span>
+            <span class="btn-text-bold">Cek di Shopee</span>
           </div>
           <span class="btn-sub-pill">Toko Amanah ↗</span>
         </a>
@@ -522,17 +520,11 @@ function renderProducts(items) {
 
         <div class="card-price-box">
           <div class="price-header-row">
-            <span class="price-sub">Estimasi Harga Toko</span>
-            <span class="price-verified-pill">✓ Link Terkurasi</span>
+            <span class="price-sub">Estimasi harga</span>
           </div>
           <div class="price-main-row">
             <div class="price-main">${product.price}</div>
-            <span class="price-grade">Toko Langganan</span>
           </div>
-        </div>
-
-        <div class="card-desc">
-          ${product.description}
         </div>
 
         <div class="card-actions">
@@ -542,7 +534,7 @@ function renderProducts(items) {
               <svg class="btn-icon-svg icon-wa" viewBox="0 0 24 24" width="17" height="17" fill="currentColor">
                 <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.196 8.196 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24m4.52 11.66c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.61.12.17 1.77 2.7 4.29 3.79.6.26 1.07.41 1.44.53.6.19 1.15.16 1.58.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.07-.12-.23-.19-.48-.31z"/>
               </svg>
-              <span class="btn-text-bold">Titip Order (Jastip)</span>
+              <span class="btn-text-bold">Chat / Jastip</span>
             </div>
             <span class="btn-wa-live">
               <span class="wa-dot"></span>
@@ -551,10 +543,6 @@ function renderProducts(items) {
           </a>
         </div>
 
-        <div class="card-trust-row">
-          <span class="trust-shield-mini">🔗</span>
-          <span>Link Afiliasi Shopee • Toko Sering Diorder</span>
-        </div>
       </div>
     `;
 
