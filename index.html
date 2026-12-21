@@ -4,10 +4,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=5.0" />
-  <meta name="theme-color" content="#fbfbfd" />
+  <meta name="theme-color" content="#f6f7f9" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <title>iVenth — Katalog Rekomendasi Toko iPhone Shopee Terpercaya & Jasa Titip Order</title>
+  <title>iVenth — Katalog iPhone</title>
   <meta name="description"
     content="Katalog kurasi rekomendasi link toko iPhone Shopee terpercaya yang sudah sering kami order. Bisa checkout langsung di Shopee atau gunakan layanan Jastip / Titip Order (bantu cek unit & bantu retur jika bermasalah)." />
 
@@ -52,6 +52,10 @@
       </div>
 
       <div class="nav-actions">
+        <a href="https://u.shopee.co.id/shopeevip?code=VIPRA76wbNt2yOzIu6jv" target="_blank" rel="noopener noreferrer"
+          class="nav-btn btn-vip">
+          VIP Gratis
+        </a>
         <a href="#jastip" class="nav-btn btn-secondary">
           <span class="btn-icon">🛡️</span>
           <span class="btn-text">Jastip & Cek Unit</span>
@@ -69,135 +73,71 @@
   <!-- MAIN WRAPPER -->
   <main class="main-content">
 
-    <!-- HERO SECTION -->
-    <section class="hero-section">
-      <div class="hero-content">
-        <div class="hero-eyebrow">
-          <span class="eyebrow-dot"></span>
-          <span>Katalog Kurasi • Bukan Stok Pribadi</span>
-        </div>
-
-        <h1 class="hero-title">
-          Katalog Rekomendasi Toko iPhone Shopee Terpercaya.
-        </h1>
-
-        <p class="hero-subtitle">
-          Kami bukan penjual langsung — semua produk di katalog ini adalah <strong>link afiliasi toko Shopee langganan</strong> yang sudah sering kami order &amp; terbukti amanah. Bisa checkout mandiri di Shopee, atau pakai <strong>Jastip iVenth</strong> untuk bantu cek unit &amp; bantu retur jika bermasalah.
-        </p>
-
-        <!-- CTA BUTTONS -->
-        <div class="hero-cta-group">
-          <a href="#katalog" class="cta-btn cta-primary" title="Langsung lihat daftar rekomendasi iPhone">
-            <span>Jelajahi Katalog</span>
-            <span class="arrow-icon">↓</span>
-          </a>
-          <a href="#jastip" class="cta-btn cta-glass" title="Lihat info jasa titip order, cek unit, dan bantu retur">
-            <span class="lightning-icon">🛡️</span>
-            <span>Jastip &amp; Cek Unit (150k–200k)</span>
-          </a>
-        </div>
-
-        <div class="hero-disclaimer-bar">
-          <span>ℹ️</span>
-          <span>Transaksi mandiri 100% melalui aplikasi Shopee (Rekber Resmi). Butuh dibantu order &amp; cek unit? Tersedia layanan Jastip.</span>
-        </div>
-      </div>
-
-      <!-- HERO VISUAL -->
-      <div class="hero-visual">
-        <div class="device-card-mockup">
-          <div class="device-card-inner">
-            <img src="banner.png" alt="Katalog Rekomendasi iPhone Shopee iVenth" class="hero-banner-img" />
-          </div>
-          <div class="floating-chip chip-top">
-            <span class="chip-icon">🛒</span>
-            <div class="chip-text">
-              <strong>Toko Langganan Shopee</strong>
-              <small>Sudah Sering Diorder &amp; Amanah</small>
-            </div>
-          </div>
-          <div class="floating-chip chip-bottom">
-            <span class="chip-icon">🛡️</span>
-            <div class="chip-text">
-              <strong>Bisa Jastip + Cek Unit</strong>
-              <small>Bantu Retur Jika Bermasalah</small>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- QUICK CATEGORY HUB -->
+    <!-- CATEGORY FIRST HOME -->
     <section class="category-hub-section" id="pilih-kategori">
       <div class="section-header">
-        <div class="section-tag">KATEGORI KATALOG</div>
-        <h2 class="section-title">Pilih Tipe iPhone yang Kamu Cari</h2>
-        <p class="section-desc">Klik kategori di bawah untuk langsung memfilter daftar rekomendasi link Shopee.</p>
+        <div class="section-tag">iVENTH CATALOG</div>
+        <h1 class="section-title">Pilih kategori</h1>
+        <p class="section-desc">Temukan iPhone yang sesuai kebutuhanmu.</p>
       </div>
 
       <div class="category-hub-grid two-cols">
-        <!-- CARD 1: IPHONE BYPASS -->
         <div class="cat-hub-card" onclick="selectCategoryAndScroll('Bypass')">
           <div class="cat-hub-top">
             <div class="cat-hub-badge badge-bypass">
-              <span>📶 Khusus WiFi • Hemat s/d 70%</span>
+              <span>Khusus WiFi</span>
             </div>
-            <div class="cat-hub-icon">📶</div>
+            <div class="cat-hub-icon" aria-hidden="true">01</div>
           </div>
-
           <div class="cat-hub-body">
-            <h3 class="cat-hub-title">Rekomendasi iPhone Bypass</h3>
-            <p class="cat-hub-sub">Khusus WiFi / Hotspot • Bebas Login iCloud Pribadi • Cocok untuk ngonten &amp; daily WiFi</p>
+            <h2 class="cat-hub-title">Bypass</h2>
+            <p class="cat-hub-sub">Pilihan lebih hemat untuk pemakaian WiFi dan hotspot.</p>
           </div>
-
           <div class="cat-hub-footer">
-            <div class="cat-hub-price-col">
-              <span class="price-lbl">Estimasi Harga Toko</span>
-              <strong class="price-val">Mulai Rp 1 Jutaan</strong>
-            </div>
             <button class="btn-hub-cta btn-hub-blue"
               onclick="event.stopPropagation(); selectCategoryAndScroll('Bypass')">
-              <span>Lihat Katalog Bypass</span>
-              <span class="hub-count-tag" id="count-hub-bypass">10 Rekomendasi</span>
-              <span class="hub-arrow">↓</span>
+              <span>Lihat pilihan</span>
+              <span class="hub-count-tag" id="count-hub-bypass">10 produk</span>
+              <span class="hub-arrow">→</span>
             </button>
           </div>
         </div>
 
-        <!-- CARD 2: IPHONE INTER NO SIMLOCK -->
         <div class="cat-hub-card highlight-hub-card" onclick="selectCategoryAndScroll('Inter No Simlock')">
           <div class="cat-hub-top">
             <div class="cat-hub-badge badge-inter">
-              <span>🌐 Sinyal All Operator Indonesia</span>
+              <span>All operator</span>
             </div>
-            <div class="cat-hub-icon">🌐</div>
+            <div class="cat-hub-icon" aria-hidden="true">02</div>
           </div>
-
           <div class="cat-hub-body">
-            <h3 class="cat-hub-title">Rekomendasi Inter No Simlock</h3>
-            <p class="cat-hub-sub">Bisa Semua Kartu SIM (Telkomsel / XL / Indosat / Tri / Smartfren) • Bebas Reset &amp; Update iOS</p>
+            <h2 class="cat-hub-title">Inter No Simlock</h2>
+            <p class="cat-hub-sub">Gunakan kartu SIM Indonesia, bebas reset dan update.</p>
           </div>
-
           <div class="cat-hub-footer">
-            <div class="cat-hub-price-col">
-              <span class="price-lbl">Estimasi Harga Toko</span>
-              <strong class="price-val">Mulai Rp 4 Jutaan</strong>
-            </div>
             <button class="btn-hub-cta btn-hub-green"
               onclick="event.stopPropagation(); selectCategoryAndScroll('Inter No Simlock')">
-              <span>Lihat Katalog Inter</span>
-              <span class="hub-count-tag" id="count-hub-inter">6 Rekomendasi</span>
-              <span class="hub-arrow">↓</span>
+              <span>Lihat pilihan</span>
+              <span class="hub-count-tag" id="count-hub-inter">6 produk</span>
+              <span class="hub-arrow">→</span>
             </button>
           </div>
         </div>
       </div>
 
-      <!-- COMPACT JASTIP STRIP -->
+      <a class="vip-banner" href="https://u.shopee.co.id/shopeevip?code=VIPRA76wbNt2yOzIu6jv"
+        target="_blank" rel="noopener noreferrer">
+        <span class="vip-banner-copy">
+          <strong>Mau harga lebih murah?</strong>
+          <small>Daftar Shopee VIP gratis lewat tombol ini.</small>
+        </span>
+        <span class="vip-banner-button">VIP Gratis <span aria-hidden="true">↗</span></span>
+      </a>
+
       <div class="jastip-strip">
         <div class="jastip-strip-left">
-          <span class="jastip-strip-badge">JASTIP / TITIP ORDER</span>
-          <p>Khawatir salah pilih atau takut unit bermasalah? <strong>Titip order lewat iVenth</strong> — kami bantu orderkan, cek unit, &amp; bantu retur kalau ada kendala. Biaya <strong>Rp 150rb</strong> (transaksi s/d 4 jt) / <strong>Rp 200rb</strong> (&gt; 4 jt).</p>
+          <span class="jastip-strip-badge">BUTUH DIBANTU?</span>
+          <p>Chat kami untuk konsultasi atau titip order dengan cek unit.</p>
         </div>
         <a href="#jastip" class="jastip-strip-btn">Info Jastip ↓</a>
       </div>
@@ -206,9 +146,9 @@
     <!-- CATALOG / PRODUCTS SECTION -->
     <section class="catalog-section" id="katalog">
       <div class="section-header">
-        <div class="section-tag">KATALOG REKOMENDASI SHOPEE</div>
-        <h2 class="section-title">Daftar Pilihan Toko Terpercaya</h2>
-        <p class="section-desc">Setiap kartu terhubung ke link toko Shopee yang sudah sering kami order. Klik <strong>Beli di Shopee</strong> untuk checkout mandiri, atau pilih <strong>Titip Order (Jastip)</strong>.</p>
+        <div class="section-tag">KATALOG</div>
+        <h2 class="section-title">Pilihan iPhone</h2>
+        <p class="section-desc">Pilih produk untuk lihat detail dan toko.</p>
       </div>
 
       <!-- FILTER & VIEW CONTROLS -->
@@ -237,14 +177,14 @@
           </div>
           <button class="view-toggle-btn" id="viewToggleBtn" onclick="toggleGridView()"
             aria-label="Ganti Tampilan Grid">
-            <span id="viewToggleIcon">⊞</span>
-            <span class="view-toggle-label" id="viewToggleLabel">2 Kolom</span>
+            <span id="viewToggleIcon">☰</span>
+            <span class="view-toggle-label" id="viewToggleLabel">1 Kolom</span>
           </button>
         </div>
       </div>
 
       <!-- PRODUCTS CONTAINER -->
-      <div class="products-grid grid-2-col" id="productContainer">
+      <div class="products-grid grid-1-col" id="productContainer">
         <!-- Injected via script.js -->
       </div>
 
@@ -328,144 +268,12 @@
       </div>
     </section>
 
-    <!-- TESTIMONIALS / PROOF OF TRUST -->
-    <section class="testimonials-section">
-      <div class="section-header">
-        <div class="section-tag">PENGALAMAN PENGGUNA</div>
-        <h2 class="section-title">Kata Mereka yang Pakai Rekomendasi &amp; Jastip</h2>
-        <p class="section-desc">Feedback dari teman-teman yang checkout lewat link rekomendasi Shopee maupun yang titip order.</p>
-      </div>
-
-      <div class="testimonials-grid">
-        <div class="testi-card">
-          <div class="testi-header">
-            <div class="testi-avatar">R</div>
-            <div class="testi-info">
-              <h4>Rian Pratama</h4>
-              <small>Jakarta • Checkout Link Shopee iPhone 15 Pro Bypass</small>
-            </div>
-            <div class="testi-badge">✓ Link Shopee</div>
-          </div>
-          <div class="testi-stars">★★★★★</div>
-          <p class="testi-quote">
-            "Sempat bingung cari toko iPhone bypass yang amanah di Shopee, untung nemu katalog iVenth. Langsung checkout di toko rekomendasinya, barang mulus 99%, Face ID aman, kamera jernih buat live."
-          </p>
-        </div>
-
-        <div class="testi-card">
-          <div class="testi-header">
-            <div class="testi-avatar">D</div>
-            <div class="testi-info">
-              <h4>Dimas Anggoro</h4>
-              <small>Surabaya • Pakai Jastip iPhone 14 Pro Max Inter</small>
-            </div>
-            <div class="testi-badge">✓ Pakai Jastip</div>
-          </div>
-          <div class="testi-stars">★★★★★</div>
-          <p class="testi-quote">
-            "Karena nilai transaksinya lumayan besar, saya pakai jasa titip 200k sekalian bantu cek unit. Dicekin detail BH, layar, sampai sinyal Telkomsel langsung ON sebelum dikirim. Aman &amp; tenang!"
-          </p>
-        </div>
-
-        <div class="testi-card">
-          <div class="testi-header">
-            <div class="testi-avatar">S</div>
-            <div class="testi-info">
-              <h4>Sarah Amalia</h4>
-              <small>Bandung • Checkout Link Shopee iPhone 13 Bypass</small>
-            </div>
-            <div class="testi-badge">✓ Link Shopee</div>
-          </div>
-          <div class="testi-stars">★★★★★</div>
-          <p class="testi-quote">
-            "Enak banget tinggal pilih dari katalog terus diarahkan ke toko Shopee yang udah langganan iVenth. Nggak perlu capek sortir toko bodong, buat ngonten TikTok &amp; Reels lancar jaya."
-          </p>
-        </div>
-
-        <div class="testi-card">
-          <div class="testi-header">
-            <div class="testi-avatar">F</div>
-            <div class="testi-info">
-              <h4>Fajar Nugraha</h4>
-              <small>Yogyakarta • Pakai Jastip iPhone 11 Bypass</small>
-            </div>
-            <div class="testi-badge">✓ Pakai Jastip</div>
-          </div>
-          <div class="testi-stars">★★★★★</div>
-          <p class="testi-quote">
-            "Pertama kali beli iPhone second online jadi pilih titip order 150k. Dibantu cek semua fungsinya dan dijelasin cara pakainya. Transparan banget karena memang fokus bantu cekin unit."
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ SECTION -->
-    <section class="faq-section" id="panduan">
-      <div class="section-header">
-        <div class="section-tag">FAQ</div>
-        <h2 class="section-title">Pertanyaan yang Sering Diajukan</h2>
-        <p class="section-desc">Penjelasan transparan seputar sistem katalog afiliasi Shopee dan layanan Jastip iVenth.</p>
-      </div>
-
-      <div class="faq-list">
-        <details class="faq-item" open>
-          <summary class="faq-question">
-            <span>Apakah iVenth menjual iPhone langsung / punya stok sendiri?</span>
-            <span class="faq-arrow">↓</span>
-          </summary>
-          <div class="faq-answer">
-            <p><strong>Tidak.</strong> iVenth adalah halaman <b>katalog afiliasi &amp; kurasi</b> yang hanya merekomendasikan link toko iPhone di Shopee yang sudah sering kami order sendiri dan terbukti amanah. Jika kamu checkout langsung lewat tombol <b>Beli di Shopee</b>, kamu bertransaksi langsung dengan toko tersebut melalui sistem Rekber resmi Shopee.</p>
-          </div>
-        </details>
-
-        <details class="faq-item">
-          <summary class="faq-question">
-            <span>Bagaimana cara kerja Jastip / Titip Order dan berapa biayanya?</span>
-            <span class="faq-arrow">↓</span>
-          </summary>
-          <div class="faq-answer">
-            <p>Kalau kamu ingin terima beres tanpa pusing cek unit atau takut ribet saat klaim garansi, kamu bisa pakai layanan <b>Jastip iVenth</b>. Kami bantu orderkan ke toko langganan terpercaya, <b>bantu cek unit</b> (fisik, fungsi, layar, kamera, BH, iCloud), dan <b>bantu urus retur</b> ke toko jika unit bermasalah. Biaya jasa: <b>Rp 150.000</b> (transaksi s/d Rp 4 juta) atau <b>Rp 200.000</b> (transaksi di atas Rp 4 juta).</p>
-          </div>
-        </details>
-
-        <details class="faq-item">
-          <summary class="faq-question">
-            <span>Apakah iPhone Bypass aman untuk pemakaian harian?</span>
-            <span class="faq-arrow">↓</span>
-          </summary>
-          <div class="faq-answer">
-            <p>Aman untuk penggunaan WiFi/Hotspot! Kamu bebas login akun iCloud pribadi sendiri, download aplikasi di App Store resmi, dan menggunakan kamera/layar/speaker normal. Syaratnya cukup sambungkan ke WiFi / Hotspot dan <b>jangan melakukan reset pabrik (Erase All Content)</b>.</p>
-          </div>
-        </details>
-
-        <details class="faq-item">
-          <summary class="faq-question">
-            <span>Apa bedanya Inter No Simlock dengan Bypass?</span>
-            <span class="faq-arrow">↓</span>
-          </summary>
-          <div class="faq-answer">
-            <p><b>Inter No Simlock</b> bisa menggunakan kartu SIM seluler Indonesia (All Operator) dan bebas di-reset maupun update iOS. Sedangkan <b>Bypass</b> difokuskan untuk koneksi internet via WiFi / Hotspot dengan harga jauh lebih hemat hingga 50–70%.</p>
-          </div>
-        </details>
-
-        <details class="faq-item">
-          <summary class="faq-question">
-            <span>Bagaimana jika unit dari toko Shopee bermasalah saat tiba?</span>
-            <span class="faq-arrow">↓</span>
-          </summary>
-          <div class="faq-answer">
-            <p>Selalu rekam <b>video unboxing lengkap tanpa jeda</b> saat paket tiba untuk syarat klaim retur resmi di Shopee. Jika kamu memesan melalui layanan <b>Jastip iVenth</b>, kami yang akan membantu mengecek dan mengurus proses returnya jika ada kendala.</p>
-          </div>
-        </details>
-      </div>
-    </section>
-
     <!-- FOOTER -->
     <footer class="footer">
       <div class="footer-top">
         <div class="footer-brand">
           <img src="logo.svg" alt="iVenth" class="footer-logo" />
-          <p>Katalog kurasi link afiliasi toko iPhone Shopee terpercaya yang sudah sering kami order, lengkap dengan layanan Jastip cek unit &amp; bantu retur.</p>
+          <p>Katalog iPhone pilihan. Chat kami untuk konsultasi atau layanan jastip.</p>
         </div>
         <div class="footer-badges">
           <div class="security-badge">
@@ -521,16 +329,6 @@
         </svg>
       </span>
       <span class="nav-label">Jastip</span>
-    </a>
-    <a href="#panduan" class="bottom-nav-item" onclick="setActiveNav(this)">
-      <span class="nav-icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-          <circle cx="12" cy="12" r="9"></circle>
-          <path d="M9.5 9.5a2.5 2.5 0 0 1 5 0c0 1.5-2.5 2-2.5 3.5"></path>
-          <circle cx="12" cy="17" r=".5" fill="currentColor"></circle>
-        </svg>
-      </span>
-      <span class="nav-label">FAQ</span>
     </a>
     <a href="https://wa.me/6281217373971?text=Halo%20Kak%20iVenth%2C%0A%0ASaya%20mau%20tanya%20rekomendasi%20toko%20iPhone%20atau%20Jastip%20%2F%20Titip%20Order."
       target="_blank" rel="noopener noreferrer" class="bottom-nav-item nav-wa-highlight">
