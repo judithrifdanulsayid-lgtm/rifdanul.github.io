@@ -112,6 +112,30 @@ const products = [
       "https://down-id.img.susercontent.com/file/sg-11134201-81ztx-mmr4hoicv6rkeb.webp"
     ]
   },
+
+  {
+    id: 12122,
+    name: "iPhone 12 basic",
+    category: "Bypass",
+    price: "Rp 1,9 – 2 Juta",
+    badge: "elegant apple",
+    isSpecial: true,
+    specs: ["Dual Camera", "Face ID ON", "Baterai Awet", "Liquid Retina", "iCloud Bebas"],
+    description: "Toko Shopee amanah pilihan untuk seri 12 Bypass. kamera jernih, cocok untuk ngonten & live.",
+    links: [
+      {
+        title: "Beli di Shopee ↗",
+        url: "https://s.shopee.co.id/40j8udCWMd"
+      }
+    ],
+    images: [
+      "https://down-id.img.susercontent.com/file/id-11134207-81zti-mwqj555m66f603.webp",
+      "https://down-id.img.susercontent.com/file/id-11134207-81ztp-mwqj555m0k5e99.webp",
+      "https://down-id.img.susercontent.com/file/id-11134207-81ztm-mwqj555m1ypu1f.webp",
+      "https://down-id.img.susercontent.com/file/id-11134207-81ztm-mwqj555m3daa08.webp",
+      "https://down-id.img.susercontent.com/file/id-11134207-81ztj-mwqj555m4ruqf5.webp"
+    ]
+  },
   {
     id: 1,
     name: "iPhone 15 Pro",
